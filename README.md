@@ -60,4 +60,4 @@ License: [GPL-2.0-or-later](LICENSE).
 
 ## Автор · Author
 
-Evgeny Fed · [zhekasystema.ru](https://zhekasystema.ru) · GitHub: [zhekasystema](https://github.com/zhekasystema)
+Евгений Федь · [zhekasystema.ru](https://zhekasystema.ru) · GitHub: [zhekasystema](https://github.com/zhekasystema)

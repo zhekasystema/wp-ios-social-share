@@ -3,7 +3,7 @@
 Plugin Name: iPhone Social Share Buttons
 Description: Легкие кнопки VK, Telegram, MAX, Одноклассники и WhatsApp в стиле iPhone с уникальным счетчиком нажатий.
 Version: 1.4
-Author: Evgeny Fed
+Author: Евгений Федь
 License: GPL-2.0-or-later
 */
 
